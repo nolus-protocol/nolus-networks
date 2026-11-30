@@ -310,6 +310,51 @@
                       },
                       "icon": "https://raw.githubusercontent.com/nolus-protocol/webapp/main/src/config/currencies/icons/solana-wnear.svg"
                     },
+                    "TTWO": {
+                      "native": {
+                        "name": "Take-Two Interactive (Backpack Securities)",
+                        "symbol": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+                        "ticker": "TTWO",
+                        "decimal_digits": "6"
+                      },
+                      "icon": "https://raw.githubusercontent.com/nolus-protocol/webapp/main/src/config/currencies/icons/solana-ttwo.svg"
+                    },
+                    "SKHY": {
+                      "native": {
+                        "name": "SK Hynix (Backpack Securities)",
+                        "symbol": "SKHYhSjuRWHgikq8eRKbtBbpABgJSkd7ytQV14i9EQ3",
+                        "ticker": "SKHY",
+                        "decimal_digits": "6"
+                      },
+                      "icon": "https://raw.githubusercontent.com/nolus-protocol/webapp/main/src/config/currencies/icons/solana-skhy.svg"
+                    },
+                    "QQQX": {
+                      "native": {
+                        "name": "Nasdaq xStock",
+                        "symbol": "Xs8S1uUs1zvS2p7iwtsG3b6fkhpvmwz4GYU3gWAmWHZ",
+                        "ticker": "QQQX",
+                        "decimal_digits": "8"
+                      },
+                      "icon": "https://raw.githubusercontent.com/nolus-protocol/webapp/main/src/config/currencies/icons/solana-qqqx.svg"
+                    },
+                    "GOOGLX": {
+                      "native": {
+                        "name": "Alphabet xStock",
+                        "symbol": "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN",
+                        "ticker": "GOOGLX",
+                        "decimal_digits": "8"
+                      },
+                      "icon": "https://raw.githubusercontent.com/nolus-protocol/webapp/main/src/config/currencies/icons/solana-googlx.svg"
+                    },
+                    "KMNO": {
+                      "native": {
+                        "name": "Kamino",
+                        "symbol": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+                        "ticker": "KMNO",
+                        "decimal_digits": "6"
+                      },
+                      "icon": "https://raw.githubusercontent.com/nolus-protocol/webapp/main/src/config/currencies/icons/solana-kmno.svg"
+                    },
                     "ANT": {
                       "native": {
                         "name": "Anthropic (Backpack Securities)",
@@ -568,6 +613,21 @@
                 },
                 "WNEAR": {
                   "dex_currency": "WNEAR"
+                },
+                "TTWO": {
+                  "dex_currency": "TTWO"
+                },
+                "SKHY": {
+                  "dex_currency": "SKHY"
+                },
+                "QQQX": {
+                  "dex_currency": "QQQX"
+                },
+                "GOOGLX": {
+                  "dex_currency": "GOOGLX"
+                },
+                "KMNO": {
+                  "dex_currency": "KMNO"
                 },
                 "ANT": {
                   "dex_currency": "ANT"
