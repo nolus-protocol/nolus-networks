@@ -336,6 +336,46 @@
                     },
                     "icon": "https://raw.githubusercontent.com/nolus-protocol/webapp/main/src/config/currencies/icons/solana-wnear.svg"
                 },
+                "TTWO": {
+                    "native": {
+                        "name": "TTWO",
+                        "symbol": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+                        "decimal_digits": 6
+                    },
+                    "icon": "https://raw.githubusercontent.com/nolus-protocol/webapp/main/src/config/currencies/icons/solana-ttwo.svg"
+                },
+                "SKHY": {
+                    "native": {
+                        "name": "SKHY",
+                        "symbol": "SKHYhSjuRWHgikq8eRKbtBbpABgJSkd7ytQV14i9EQ3",
+                        "decimal_digits": 6
+                    },
+                    "icon": "https://raw.githubusercontent.com/nolus-protocol/webapp/main/src/config/currencies/icons/solana-skhy.svg"
+                },
+                "QQQX": {
+                    "native": {
+                        "name": "QQQX",
+                        "symbol": "Xs8S1uUs1zvS2p7iwtsG3b6fkhpvmwz4GYU3gWAmWHZ",
+                        "decimal_digits": 8
+                    },
+                    "icon": "https://raw.githubusercontent.com/nolus-protocol/webapp/main/src/config/currencies/icons/solana-qqqx.svg"
+                },
+                "GOOGLX": {
+                    "native": {
+                        "name": "GOOGLX",
+                        "symbol": "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN",
+                        "decimal_digits": 8
+                    },
+                    "icon": "https://raw.githubusercontent.com/nolus-protocol/webapp/main/src/config/currencies/icons/solana-googlx.svg"
+                },
+                "KMNO": {
+                    "native": {
+                        "name": "KMNO",
+                        "symbol": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+                        "decimal_digits": 6
+                    },
+                    "icon": "https://raw.githubusercontent.com/nolus-protocol/webapp/main/src/config/currencies/icons/solana-kmno.svg"
+                },
                 "ANT": {
                     "native": {
                         "name": "ANT",
